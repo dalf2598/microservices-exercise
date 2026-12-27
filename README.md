@@ -19,5 +19,5 @@ docker compose -p microservices up -d
 - Recuerda que no es necesario usar Postman, simplemente es el metodo que recomiendo
 
 ## Notas
-Spring version: `3.3.3`
+Spring Boot version: `4.2.1`
 JDK version: `22.0.2` 
